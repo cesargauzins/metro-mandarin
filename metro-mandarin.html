@@ -450,76 +450,76 @@ main{min-width:0;padding-block:18px 110px}
 // Chaque phrase : [mots séparés par |, pinyin aligné par |, français, note facultative]
 const LINES=[
 {name:"Les bases",st:[["莘庄","Xīnzhuāng"],["徐家汇","Xújiāhuì"],["陕西南路","Shǎnxī Nánlù"],["人民广场","Rénmín Guǎngchǎng"],["上海火车站","Shànghǎi Huǒchēzhàn"]],L:[
- {t:"Salutations",i:[["你好","nǐ hǎo","Bonjour"],["您好","nín hǎo","Bonjour (poli)","Version respectueuse : à la réception d'un hôtel ou pour une personne âgée."],["再见","zàijiàn","Au revoir"],["谢谢","xièxie","Merci"],["不客气","bú kèqi","De rien","不 bù devient bú devant un 4e ton."]],c:[{w:"Un ami",z:"谢谢！",p:"Xièxie !",f:"Merci !",a:4}]},
- {t:"Politesse",i:[["对不起","duìbuqǐ","Pardon, désolé(e)"],["没关系","méi guānxi","Ce n'est pas grave"],["请","qǐng","S'il vous plaît"],["不好意思","bù hǎoyìsi","Excusez-moi","Le mot magique pour interpeller quelqu'un ou s'excuser d'un petit dérangement."],["麻烦|你","máfan|nǐ","Je peux vous embêter ? (pour demander un service)"]],c:[{w:"Un passant",z:"对不起！",p:"Duìbuqǐ !",f:"Pardon !",a:1}]},
- {t:"Comprendre",i:[["是","shì","Oui, c'est ça"],["不是","bú shì","Non, ce n'est pas ça"],["对","duì","Exact, c'est juste"],["我|听不懂","wǒ|tīng bu dǒng","Je ne comprends pas (à l'oral)"],["请|再|说|一遍","qǐng|zài|shuō|yí biàn","Vous pouvez répéter ?"]]},
- {t:"Survie",i:[["我|不|会|说|中文","wǒ|bú|huì|shuō|Zhōngwén","Je ne parle pas chinois"],["你|会|说|英文|吗？","nǐ|huì|shuō|Yīngwén|ma?","Vous parlez anglais ?"],["慢|一点","màn|yìdiǎn","Plus lentement, s'il vous plaît"],["好的","hǎo de","D'accord"],["厕所|在|哪儿？","cèsuǒ|zài|nǎr?","Où sont les toilettes ?"]],c:[{w:"Un serveur",z:"你会说中文吗？",p:"Nǐ huì shuō Zhōngwén ma ?",f:"Vous parlez chinois ?",a:0}]}
+ {t:"Salutations",i:[["你好","nǐ hǎo","Bonjour"],["再见","zàijiàn","Au revoir"],["谢谢","xièxie","Merci"],["不客气","bú kèqi","De rien"]],c:[{w:"Un ami",z:"谢谢！",p:"Xièxie !",f:"Merci !",a:3}]},
+ {t:"Politesse",i:[["对不起","duìbuqǐ","Pardon, désolé(e)"],["没关系","méi guānxi","Pas grave"],["请","qǐng","S'il vous plaît"],["不好意思","bù hǎoyìsi","Excusez-moi","Pour interpeller quelqu'un ou s'excuser d'un petit dérangement."]],c:[{w:"Un passant",z:"对不起！",p:"Duìbuqǐ !",f:"Pardon !",a:1}]},
+ {t:"Comprendre",i:[["是","shì","Oui, c'est ça"],["不是","bú shì","Non, ce n'est pas ça"],["对","duì","Exact"],["听不懂","tīng bu dǒng","Je ne comprends pas"],["再|说|一遍","zài|shuō|yí biàn","Vous pouvez répéter ?"]]},
+ {t:"Survie",i:[["不|会|中文","bú|huì|Zhōngwén","Je ne parle pas chinois"],["会|英文|吗？","huì|Yīngwén|ma?","Vous parlez anglais ?"],["慢|一点","màn|yìdiǎn","Plus lentement"],["好的","hǎo de","D'accord"],["厕所|在|哪儿？","cèsuǒ|zài|nǎr?","Où sont les toilettes ?"]],c:[{w:"Un serveur",z:"你会中文吗？",p:"Nǐ huì Zhōngwén ma ?",f:"Vous parlez chinois ?",a:0,x:[3]}]}
 ]},
 {name:"Se présenter",st:[["虹桥火车站","Hóngqiáo Huǒchēzhàn"],["静安寺","Jìng'ān Sì"],["南京东路","Nánjīng Dōnglù"],["陆家嘴","Lùjiāzuǐ"],["浦东国际机场","Pǔdōng Guójì Jīchǎng"]],L:[
- {t:"Qui es-tu ?",i:[["你|叫|什么|名字？","nǐ|jiào|shénme|míngzi?","Comment tu t'appelles ?"],["我|是|学生","wǒ|shì|xuésheng","Je suis étudiant(e)"],["我|是|法国人","wǒ|shì|Fǎguó rén","Je suis français(e)"],["你|是|哪国人？","nǐ|shì|nǎ guó rén?","Tu viens de quel pays ?"],["很|高兴|认识|你","hěn|gāoxìng|rènshi|nǐ","Ravi(e) de te rencontrer"]],c:[{w:"Une étudiante",z:"你是哪国人？",p:"Nǐ shì nǎ guó rén ?",f:"Tu viens de quel pays ?",a:2}]},
- {t:"Les études",i:[["我|来自|法国","wǒ|láizì|Fǎguó","Je viens de France"],["我|在|上海|留学","wǒ|zài|Shànghǎi|liúxué","Je fais mes études à Shanghai"],["我|是|交换生","wǒ|shì|jiāohuànshēng","Je suis étudiant(e) en échange"],["你|学|什么？","nǐ|xué|shénme?","Tu étudies quoi ?"],["我|学|商科","wǒ|xué|shāngkē","J'étudie le commerce","Remplace 商科 par ta matière : 工程 gōngchéng (ingénierie), 法律 fǎlǜ (droit), 设计 shèjì (design)."]],c:[{w:"Un camarade",z:"你学什么？",p:"Nǐ xué shénme ?",f:"Tu étudies quoi ?",a:4}]},
- {t:"Questions",i:[["你|多大？","nǐ|duō dà?","Tu as quel âge ?"],["我|二十二|岁","wǒ|èrshí'èr|suì","J'ai 22 ans"],["你|呢？","nǐ|ne?","Et toi ?"],["我|也|是","wǒ|yě|shì","Moi aussi"],["你|住|在|哪儿？","nǐ|zhù|zài|nǎr?","Tu habites où ?"]],c:[{w:"Un camarade",z:"你多大？",p:"Nǐ duō dà ?",f:"Tu as quel âge ?",a:1}]},
- {t:"Le chinois",i:[["我|在|学|中文","wǒ|zài|xué|Zhōngwén","J'apprends le chinois"],["我|的|中文|不|好","wǒ|de|Zhōngwén|bù|hǎo","Mon chinois n'est pas bon"],["我|第一次|来|中国","wǒ|dì-yī cì|lái|Zhōngguó","C'est ma première fois en Chine"],["我|喜欢|中国菜","wǒ|xǐhuan|Zhōngguó cài","J'aime la cuisine chinoise"],["你|会|说|法语|吗？","nǐ|huì|shuō|Fǎyǔ|ma?","Tu parles français ?"]],c:[{w:"Une amie",z:"你的中文很好！",p:"Nǐ de Zhōngwén hěn hǎo !",f:"Ton chinois est très bon !",a:1}]}
+ {t:"Qui es-tu ?",i:[["你|叫|什么？","nǐ|jiào|shénme?","Comment tu t'appelles ?"],["我|叫|Léo","wǒ|jiào|Léo","Je m'appelle Léo","Remplace Léo par ton prénom."],["你|是|哪国人？","nǐ|shì|nǎ guó rén?","Tu viens de quel pays ?"],["我|是|法国人","wǒ|shì|Fǎguó rén","Je suis français(e)"],["我|是|学生","wǒ|shì|xuésheng","Je suis étudiant(e)"]],c:[{w:"Une étudiante",z:"你是哪国人？",p:"Nǐ shì nǎ guó rén ?",f:"Tu viens de quel pays ?",a:3}]},
+ {t:"Les études",i:[["你|学|什么？","nǐ|xué|shénme?","Tu étudies quoi ?"],["我|学|商科","wǒ|xué|shāngkē","J'étudie le commerce","Ta matière à la place de 商科 : 工程 gōngchéng (ingénierie), 法律 fǎlǜ (droit), 设计 shèjì (design)."],["我|是|留学生","wǒ|shì|liúxuéshēng","Je suis étudiant(e) étranger(e)"],["我|在|上海","wǒ|zài|Shànghǎi","Je suis à Shanghai"]],c:[{w:"Un camarade",z:"你学什么？",p:"Nǐ xué shénme ?",f:"Tu étudies quoi ?",a:1}]},
+ {t:"Questions",i:[["你|多大？","nǐ|duō dà?","Tu as quel âge ?"],["我|二十二","wǒ|èrshí'èr","J'ai 22 ans"],["你|呢？","nǐ|ne?","Et toi ?"],["我|也|是","wǒ|yě|shì","Moi aussi"],["你|住|哪儿？","nǐ|zhù|nǎr?","Tu habites où ?"]],c:[{w:"Un camarade",z:"你多大？",p:"Nǐ duō dà ?",f:"Tu as quel âge ?",a:1}]},
+ {t:"Le chinois",i:[["我|学|中文","wǒ|xué|Zhōngwén","J'apprends le chinois"],["一点点","yìdiǎndiǎn","Un tout petit peu"],["第一次|来","dì-yī cì|lái","C'est ma première fois ici"],["会|法语|吗？","huì|Fǎyǔ|ma?","Tu parles français ?"]],c:[{w:"Une amie",z:"你会中文吗？",p:"Nǐ huì Zhōngwén ma ?",f:"Tu parles chinois ?",a:1,x:[0]}]}
 ]},
 {name:"Nombres et prix",st:[["上海南站","Shànghǎi Nánzhàn"],["宜山路","Yíshān Lù"],["中山公园","Zhōngshān Gōngyuán"],["虹口足球场","Hóngkǒu Zúqiúchǎng"],["江湾镇","Jiāngwān Zhèn"]],L:[
  {t:"De 1 à 5",i:[["一","yī","Un (1)"],["二","èr","Deux (2)"],["三","sān","Trois (3)"],["四","sì","Quatre (4)"],["五","wǔ","Cinq (5)"]]},
  {t:"De 6 à 10",i:[["六","liù","Six (6)"],["七","qī","Sept (7)"],["八","bā","Huit (8)"],["九","jiǔ","Neuf (9)"],["十","shí","Dix (10)"]]},
- {t:"Grands nombres",i:[["零","líng","Zéro (0)"],["二十","èrshí","Vingt (20)"],["五十","wǔshí","Cinquante (50)"],["一百","yìbǎi","Cent (100)"],["两","liǎng","Deux (devant un classificateur)","On dit 两个 liǎng ge (deux choses), 两位 liǎng wèi (deux personnes)."]]},
- {t:"Les prix",i:[["多少|钱？","duōshao|qián?","Combien ça coûte ?"],["三十|块","sānshí|kuài","30 yuans","块 kuài est le mot courant pour yuan (元 yuán sur les étiquettes)."],["这个","zhège","Celui-ci, ça"],["太|贵|了","tài|guì|le","C'est trop cher"],["便宜|一点|吧","piányi|yìdiǎn|ba","Un peu moins cher ?"]],c:[{w:"Un vendeur",z:"一百块。",p:"Yìbǎi kuài.",f:"100 yuans.",a:3,x:[4]}]}
+ {t:"Grands nombres",i:[["零","líng","Zéro (0)"],["二十","èrshí","Vingt (20)"],["五十","wǔshí","Cinquante (50)"],["一百","yìbǎi","Cent (100)"],["两个","liǎng ge","Deux (pour des objets)","Pour compter des choses, « deux » se dit 两 liǎng, pas 二 èr."]]},
+ {t:"Les prix",i:[["多少|钱？","duōshao|qián?","Combien ça coûte ?"],["三十|块","sānshí|kuài","30 yuans"],["这个","zhège","Celui-ci, ça"],["太|贵|了","tài|guì|le","C'est trop cher"],["便宜|一点","piányi|yìdiǎn","Un peu moins cher"]],c:[{w:"Un vendeur",z:"一百块。",p:"Yìbǎi kuài.",f:"100 yuans.",a:3,x:[4]}]}
 ]},
 {name:"À l'hôtel",st:[["上海体育馆","Shànghǎi Tǐyùguǎn"],["东安路","Dōng'ān Lù"],["世纪大道","Shìjì Dàdào"],["浦东大道","Pǔdōng Dàdào"],["大连路","Dàlián Lù"]],L:[
- {t:"L'arrivée",i:[["我|有|预订","wǒ|yǒu|yùdìng","J'ai une réservation"],["我|要|办|入住","wǒ|yào|bàn|rùzhù","Je voudrais faire le check-in"],["这|是|我|的|护照","zhè|shì|wǒ|de|hùzhào","Voici mon passeport"],["我|订|了|两|晚","wǒ|dìng|le|liǎng|wǎn","J'ai réservé deux nuits"],["有|空|房间|吗？","yǒu|kòng|fángjiān|ma?","Vous avez une chambre libre ?"]],c:[{w:"La réception",z:"您好，请出示护照。",p:"Nín hǎo, qǐng chūshì hùzhào.",f:"Bonjour, votre passeport, s'il vous plaît.",a:2},{w:"La réception",z:"您有预订吗？",p:"Nín yǒu yùdìng ma ?",f:"Vous avez une réservation ?",a:0}]},
- {t:"La chambre",i:[["房间|在|几|楼？","fángjiān|zài|jǐ|lóu?","La chambre est à quel étage ?"],["押金|多少？","yājīn|duōshao?","La caution, c'est combien ?","Les hôtels chinois demandent souvent une caution à l'arrivée, rendue au départ."],["早餐|几点？","zǎocān|jǐ diǎn?","Le petit-déjeuner, c'est à quelle heure ?"],["WiFi|密码|是|多少？","WiFi|mìmǎ|shì|duōshao?","Quel est le mot de passe du wifi ?"],["电梯|在|哪儿？","diàntī|zài|nǎr?","Où est l'ascenseur ?"]]},
- {t:"Un problème",i:[["空调|坏|了","kōngtiáo|huài|le","La clim est en panne"],["没有|热水","méiyǒu|rèshuǐ","Il n'y a pas d'eau chaude"],["房卡|不|能|用","fángkǎ|bù|néng|yòng","La carte de la chambre ne marche pas"],["可以|换|房间|吗？","kěyǐ|huàn|fángjiān|ma?","Je peux changer de chambre ?"],["请|帮|我|一下","qǐng|bāng|wǒ|yíxià","Vous pouvez m'aider ?"]]},
- {t:"Le départ",i:[["我|要|退房","wǒ|yào|tuìfáng","Je voudrais faire le check-out"],["几点|退房？","jǐ diǎn|tuìfáng?","Le check-out, c'est à quelle heure ?"],["可以|寄存|行李|吗？","kěyǐ|jìcún|xíngli|ma?","Je peux laisser mes bagages ?"],["请|帮|我|叫|一辆|出租车","qǐng|bāng|wǒ|jiào|yí liàng|chūzūchē","Vous pouvez m'appeler un taxi ?"],["可以|开|发票|吗？","kěyǐ|kāi|fāpiào|ma?","Vous pouvez me faire une facture ?"]],c:[{w:"La réception",z:"您要退房吗？",p:"Nín yào tuìfáng ma ?",f:"Vous voulez faire le check-out ?",a:0,x:[1]}]}
+ {t:"L'arrivée",i:[["有|预订","yǒu|yùdìng","J'ai une réservation"],["我|的|护照","wǒ|de|hùzhào","Mon passeport"],["入住","rùzhù","Check-in"],["两|晚","liǎng|wǎn","Deux nuits"],["有|房间|吗？","yǒu|fángjiān|ma?","Vous avez une chambre ?"]],c:[{w:"La réception",z:"有护照吗？",p:"Yǒu hùzhào ma ?",f:"Vous avez votre passeport ?",a:1,x:[0]},{w:"La réception",z:"有预订吗？",p:"Yǒu yùdìng ma ?",f:"Vous avez une réservation ?",a:0}]},
+ {t:"La chambre",i:[["几|楼？","jǐ|lóu?","Quel étage ?"],["WiFi|密码？","WiFi|mìmǎ?","Le mot de passe du wifi ?"],["早餐|几点？","zǎocān|jǐ diǎn?","Le petit-déjeuner, à quelle heure ?"],["电梯|在|哪儿？","diàntī|zài|nǎr?","Où est l'ascenseur ?"]]},
+ {t:"Un problème",i:[["空调|坏|了","kōngtiáo|huài|le","La clim est en panne"],["房卡|坏|了","fángkǎ|huài|le","La carte de la chambre ne marche plus"],["没有|热水","méiyǒu|rèshuǐ","Il n'y a pas d'eau chaude"],["可以|换|吗？","kěyǐ|huàn|ma?","Je peux changer ?"],["帮|我|一下","bāng|wǒ|yíxià","Vous pouvez m'aider ?"]]},
+ {t:"Le départ",i:[["退房","tuìfáng","Check-out"],["几点|退房？","jǐ diǎn|tuìfáng?","Le check-out, à quelle heure ?"],["行李|放|这儿","xíngli|fàng|zhèr","Je laisse mes bagages ici"],["叫|出租车","jiào|chūzūchē","Appeler un taxi"],["发票","fāpiào","La facture"]],c:[{w:"La réception",z:"退房吗？",p:"Tuìfáng ma ?",f:"Vous partez ?",a:0,x:[1]}]}
 ]},
 {name:"Au restaurant",st:[["春申路","Chūnshēn Lù"],["银都路","Yíndū Lù"],["剑川路","Jiànchuān Lù"],["东川路","Dōngchuān Lù"],["闵行开发区","Mǐnháng Kāifāqū"]],L:[
- {t:"Entrer",i:[["两|位","liǎng|wèi","Deux personnes"],["有|位子|吗？","yǒu|wèizi|ma?","Vous avez une table ?"],["请|给|我|菜单","qǐng|gěi|wǒ|càidān","Le menu, s'il vous plaît"],["有|英文|菜单|吗？","yǒu|Yīngwén|càidān|ma?","Vous avez un menu en anglais ?"],["服务员！","fúwùyuán!","Serveur !","Beaucoup de Chinois appellent aussi le serveur avec un simple 你好 !"]],c:[{w:"Le serveur",z:"你们几位？",p:"Nǐmen jǐ wèi ?",f:"Vous êtes combien ?",a:0}]},
- {t:"Commander",i:[["我|要|这个","wǒ|yào|zhège","Je prends ça"],["我|要|一|碗|面","wǒ|yào|yì|wǎn|miàn","Je voudrais un bol de nouilles"],["来|一份|饺子","lái|yí fèn|jiǎozi","Une portion de raviolis"],["有|什么|推荐？","yǒu|shénme|tuījiàn?","Qu'est-ce que vous recommandez ?"],["就|这些","jiù|zhèxiē","Ce sera tout"]],c:[{w:"Le serveur",z:"您要点什么？",p:"Nín yào diǎn shénme ?",f:"Qu'est-ce que vous prenez ?",a:0,x:[1,2,3]},{w:"Le serveur",z:"还要别的吗？",p:"Hái yào bié de ma ?",f:"Autre chose ?",a:4}]},
- {t:"Plats et boissons",i:[["米饭","mǐfàn","Du riz"],["鸡肉","jīròu","Du poulet"],["一|杯|水","yì|bēi|shuǐ","Un verre d'eau"],["一|瓶|啤酒","yì|píng|píjiǔ","Une bouteille de bière"],["我|要|冰|的","wǒ|yào|bīng|de","Je le veux bien frais","En Chine, l'eau et parfois les boissons sont servies chaudes ou tièdes."]]},
- {t:"Sur place ou à emporter",i:[["在|这儿|吃","zài|zhèr|chī","Sur place"],["带|走","dài|zǒu","À emporter"],["打包","dǎbāo","Emballer (les restes)"],["要|等|多久？","yào|děng|duōjiǔ?","Il faut attendre combien de temps ?"],["可以|扫码|点餐|吗？","kěyǐ|sǎo mǎ|diǎn cān|ma?","On commande en scannant le QR code ?"]],c:[{w:"Le serveur",z:"在这儿吃还是带走？",p:"Zài zhèr chī háishi dài zǒu ?",f:"Sur place ou à emporter ?",a:0,x:[1,2]}]}
+ {t:"Entrer",i:[["两|位","liǎng|wèi","Deux personnes"],["有|位子|吗？","yǒu|wèizi|ma?","Vous avez une table ?"],["菜单","càidān","Le menu"],["英文|菜单","Yīngwén|càidān","Le menu en anglais"],["服务员！","fúwùyuán!","Serveur !"]],c:[{w:"Le serveur",z:"几位？",p:"Jǐ wèi ?",f:"Vous êtes combien ?",a:0}]},
+ {t:"Commander",i:[["我|要|这个","wǒ|yào|zhège","Je prends ça"],["一|碗|面","yì|wǎn|miàn","Un bol de nouilles"],["饺子","jiǎozi","Des raviolis"],["就|这些","jiù|zhèxiē","Ce sera tout"]],c:[{w:"Le serveur",z:"要什么？",p:"Yào shénme ?",f:"Vous prenez quoi ?",a:0,x:[1,2]},{w:"Le serveur",z:"还要吗？",p:"Hái yào ma ?",f:"Autre chose ?",a:3,x:[0,1,2]}]},
+ {t:"Plats et boissons",i:[["米饭","mǐfàn","Du riz"],["鸡肉","jīròu","Du poulet"],["一|杯|水","yì|bēi|shuǐ","Un verre d'eau"],["啤酒","píjiǔ","De la bière"],["冰的","bīng de","Bien frais","À préciser : en Chine, l'eau est souvent servie chaude ou tiède."]]},
+ {t:"Sur place ou à emporter",i:[["在|这儿|吃","zài|zhèr|chī","Sur place"],["带|走","dài|zǒu","À emporter"],["打包","dǎbāo","Emballer les restes"],["等|多久？","děng|duōjiǔ?","Il faut attendre combien de temps ?"],["扫码","sǎo mǎ","Scanner le QR code"]],c:[{w:"Le serveur",z:"在这儿吃还是带走？",p:"Zài zhèr chī háishi dài zǒu ?",f:"Sur place ou à emporter ?",a:0,x:[1,2]}]}
 ]},
 {name:"Goûts et addition",st:[["东方体育中心","Dōngfāng Tǐyù Zhōngxīn"],["高科西路","Gāokē Xīlù"],["源深体育中心","Yuánshēn Tǐyù Zhōngxīn"],["五莲路","Wǔlián Lù"],["港城路","Gǎngchéng Lù"]],L:[
- {t:"Les goûts",i:[["辣","là","Épicé"],["不要|辣","bú yào|là","Pas épicé"],["微辣","wēi là","Légèrement épicé"],["好吃！","hǎochī!","C'est bon !"],["太|咸|了","tài|xián|le","C'est trop salé"]],c:[{w:"Le serveur",z:"要辣吗？",p:"Yào là ma ?",f:"Vous le voulez épicé ?",a:1,x:[0,2]}]},
- {t:"Régimes et allergies",i:[["我|不|吃|肉","wǒ|bù|chī|ròu","Je ne mange pas de viande"],["我|吃|素","wǒ|chī|sù","Je suis végétarien(ne)"],["我|对|花生|过敏","wǒ|duì|huāshēng|guòmǐn","Je suis allergique aux cacahuètes"],["不要|香菜","bú yào|xiāngcài","Sans coriandre"],["有|猪肉|吗？","yǒu|zhūròu|ma?","Il y a du porc dedans ?"]]},
- {t:"Payer",i:[["买单！","mǎidān!","L'addition !"],["可以|刷卡|吗？","kěyǐ|shuā kǎ|ma?","Je peux payer par carte ?"],["我|用|支付宝","wǒ|yòng|Zhīfùbǎo","Je paie avec Alipay"],["我|扫|你","wǒ|sǎo|nǐ","Je scanne ton QR code","Au comptoir, c'est souvent toi qui scannes le QR code du commerçant."],["我们|AA|吧","wǒmen|AA|ba","On partage l'addition"]],c:[{w:"La caisse",z:"微信还是支付宝？",p:"Wēixìn háishi Zhīfùbǎo ?",f:"WeChat ou Alipay ?",a:2}]},
- {t:"À table",i:[["筷子","kuàizi","Des baguettes"],["请|给|我|一个|勺子","qǐng|gěi|wǒ|yí ge|sháozi","Une cuillère, s'il vous plaît"],["再|来|一个","zài|lái|yí ge","Encore un, s'il vous plaît"],["吃饱|了","chībǎo|le","J'ai bien mangé"],["干杯！","gānbēi!","Santé !"]]}
+ {t:"Les goûts",i:[["辣","là","Épicé"],["不要|辣","bú yào|là","Pas épicé"],["微辣","wēi là","Un peu épicé"],["好吃！","hǎochī!","C'est bon !"],["太|咸|了","tài|xián|le","C'est trop salé"]],c:[{w:"Le serveur",z:"要辣吗？",p:"Yào là ma ?",f:"Vous le voulez épicé ?",a:1,x:[0,2]}]},
+ {t:"Régimes et allergies",i:[["不|吃|肉","bù|chī|ròu","Je ne mange pas de viande"],["我|吃|素","wǒ|chī|sù","Je suis végétarien(ne)"],["花生|过敏","huāshēng|guòmǐn","Allergique aux cacahuètes"],["不要|香菜","bú yào|xiāngcài","Sans coriandre"],["有|猪肉|吗？","yǒu|zhūròu|ma?","Il y a du porc ?"]]},
+ {t:"Payer",i:[["买单！","mǎidān!","L'addition !"],["支付宝","Zhīfùbǎo","Alipay"],["微信","Wēixìn","WeChat"],["刷卡","shuā kǎ","Par carte"],["AA|吧","AA|ba","On partage l'addition"]],c:[{w:"La caisse",z:"微信还是支付宝？",p:"Wēixìn háishi Zhīfùbǎo ?",f:"WeChat ou Alipay ?",a:1,x:[2,3]}]},
+ {t:"À table",i:[["筷子","kuàizi","Des baguettes"],["勺子","sháozi","Une cuillère"],["再|来|一个","zài|lái|yí ge","Encore un"],["吃饱|了","chībǎo|le","J'ai bien mangé"],["干杯！","gānbēi!","Santé !"]]}
 ]},
 {name:"Se déplacer",st:[["花木路","Huāmù Lù"],["龙阳路","Lóngyáng Lù"],["长寿路","Chángshòu Lù"],["镇坪路","Zhènpíng Lù"],["美兰湖","Měilán Hú"]],L:[
- {t:"En taxi",i:[["师傅，|我|去|这儿","shīfu,|wǒ|qù|zhèr","Chauffeur, je vais ici","师傅 shīfu : façon polie d'appeler un chauffeur. Montre l'adresse sur ton téléphone."],["到|这个|地址","dào|zhège|dìzhǐ","À cette adresse"],["在|这儿|停","zài|zhèr|tíng","Arrêtez-vous ici"],["多久|能|到？","duōjiǔ|néng|dào?","On arrive dans combien de temps ?"],["开|慢|一点","kāi|màn|yìdiǎn","Roulez plus doucement"]],c:[{w:"Le chauffeur",z:"去哪儿？",p:"Qù nǎr ?",f:"Vous allez où ?",a:0,x:[1]}]},
- {t:"En métro",i:[["地铁站|在|哪儿？","dìtiě zhàn|zài|nǎr?","Où est la station de métro ?"],["去|外滩|怎么|走？","qù|Wàitān|zěnme|zǒu?","Comment on va au Bund ?"],["坐|几|号|线？","zuò|jǐ|hào|xiàn?","Je prends quelle ligne ?"],["在|哪儿|换乘？","zài|nǎr|huànchéng?","Où est-ce qu'on change ?"],["下|一|站","xià|yí|zhàn","Prochaine station"]]},
+ {t:"En taxi",i:[["师傅！","shīfu!","Chauffeur ! (poli)"],["去|这儿","qù|zhèr","Je vais ici","Montre l'adresse sur ton téléphone en même temps."],["在|这儿|停","zài|zhèr|tíng","Arrêtez-vous ici"],["多久|到？","duōjiǔ|dào?","On arrive dans combien de temps ?"]],c:[{w:"Le chauffeur",z:"去哪儿？",p:"Qù nǎr ?",f:"Vous allez où ?",a:1}]},
+ {t:"En métro",i:[["地铁","dìtiě","Le métro"],["几|号|线？","jǐ|hào|xiàn?","Quelle ligne ?"],["怎么|走？","zěnme|zǒu?","On y va comment ?"],["换乘","huànchéng","Changer de ligne"],["下|一|站","xià|yí|zhàn","Prochaine station"]]},
  {t:"Les directions",i:[["左边","zuǒbian","À gauche"],["右边","yòubian","À droite"],["一直|走","yìzhí|zǒu","Tout droit"],["远|吗？","yuǎn|ma?","C'est loin ?"],["很|近","hěn|jìn","C'est tout près"]]},
- {t:"Train et avion",i:[["火车站","huǒchē zhàn","La gare"],["机场","jīchǎng","L'aéroport"],["我|要|一张|去|北京|的|票","wǒ|yào|yì zhāng|qù|Běijīng|de|piào","Je voudrais un billet pour Pékin"],["几点|出发？","jǐ diǎn|chūfā?","Ça part à quelle heure ?"],["我|迷路|了","wǒ|mílù|le","Je suis perdu(e)"]]}
+ {t:"Train et avion",i:[["火车站","huǒchē zhàn","La gare"],["机场","jīchǎng","L'aéroport"],["一张|票","yì zhāng|piào","Un billet"],["几点|走？","jǐ diǎn|zǒu?","On part à quelle heure ?"],["迷路|了","mílù|le","Je suis perdu(e)"]]}
 ]},
 {name:"Acheter et marchander",st:[["沈杜公路","Shěndù Gōnglù"],["西藏南路","Xīzàng Nánlù"],["大世界","Dà Shìjiè"],["曲阳路","Qūyáng Lù"],["市光路","Shìguāng Lù"]],L:[
- {t:"En boutique",i:[["我|看看","wǒ|kànkan","Je regarde juste"],["有|别的|颜色|吗？","yǒu|bié de|yánsè|ma?","Vous avez d'autres couleurs ?"],["可以|试|一下|吗？","kěyǐ|shì|yíxià|ma?","Je peux essayer ?"],["太|大|了","tài|dà|le","C'est trop grand"],["有|小|一点|的|吗？","yǒu|xiǎo|yìdiǎn|de|ma?","Vous avez plus petit ?"]]},
- {t:"Marchander",i:[["能|便宜|点|吗？","néng|piányi|diǎn|ma?","Vous pouvez baisser le prix ?"],["一百|块|行|吗？","yìbǎi|kuài|xíng|ma?","100 yuans, ça va ?"],["最|低|多少？","zuì|dī|duōshao?","C'est quoi votre dernier prix ?"],["我|不|要|了","wǒ|bú|yào|le","Finalement, je n'en veux pas"],["好，|成交！","hǎo,|chéngjiāo!","OK, marché conclu !"]],c:[{w:"Le vendeur",z:"两百块。",p:"Liǎng bǎi kuài.",f:"200 yuans.",a:0,x:[1,2]}]},
- {t:"À la supérette",i:[["这个|多少|钱？","zhège|duōshao|qián?","Combien coûte celui-ci ?"],["我|要|两个","wǒ|yào|liǎng ge","J'en veux deux"],["不|用|了，|谢谢","bú|yòng|le,|xièxie","Pas besoin, merci"],["有|充电器|吗？","yǒu|chōngdiànqì|ma?","Vous avez des chargeurs ?"],["可以|用|微信|吗？","kěyǐ|yòng|Wēixìn|ma?","Je peux payer avec WeChat ?"]],c:[{w:"Le caissier",z:"要袋子吗？",p:"Yào dàizi ma ?",f:"Vous voulez un sac ?",a:2}]},
- {t:"Les quantités",i:[["一斤|苹果","yì jīn|píngguǒ","Une livre de pommes","1 jīn = 500 g. Sur les marchés, les prix sont affichés au jīn."],["一点儿","yìdiǎnr","Un peu"],["太|多|了","tài|duō|le","C'est trop"],["够|了","gòu|le","Ça suffit"],["还|有|吗？","hái|yǒu|ma?","Il en reste ?"]]}
+ {t:"En boutique",i:[["我|看看","wǒ|kànkan","Je regarde juste"],["可以|试|吗？","kěyǐ|shì|ma?","Je peux essayer ?"],["太|大|了","tài|dà|le","C'est trop grand"],["太|小|了","tài|xiǎo|le","C'est trop petit"]]},
+ {t:"Marchander",i:[["一百，|行|吗？","yìbǎi,|xíng|ma?","100, ça va ?"],["最低|多少？","zuì dī|duōshao?","Votre dernier prix ?"],["不要|了","bú yào|le","Je n'en veux plus"],["成交！","chéngjiāo!","Marché conclu !"]],c:[{w:"Le vendeur",z:"两百块。",p:"Liǎng bǎi kuài.",f:"200 yuans.",a:0,x:[1,2,3]}]},
+ {t:"À la supérette",i:[["这个|多少|钱？","zhège|duōshao|qián?","C'est combien, ça ?"],["我|要|两个","wǒ|yào|liǎng ge","J'en veux deux"],["不用|了","bú yòng|le","Pas besoin"],["袋子","dàizi","Un sac"],["充电器","chōngdiànqì","Un chargeur"]],c:[{w:"Le caissier",z:"要袋子吗？",p:"Yào dàizi ma ?",f:"Vous voulez un sac ?",a:2,x:[1,3]}]},
+ {t:"Les quantités",i:[["一斤|苹果","yì jīn|píngguǒ","Une livre de pommes","1 jīn = 500 g. Au marché, les prix sont au jīn."],["太|多|了","tài|duō|le","C'est trop"],["够|了","gòu|le","Ça suffit"],["还|有|吗？","hái|yǒu|ma?","Il en reste ?"]]}
 ]},
 {name:"Vie étudiante",st:[["松江大学城","Sōngjiāng Dàxuéchéng"],["七宝","Qībǎo"],["打浦桥","Dǎpǔqiáo"],["马当路","Mǎdāng Lù"],["商城路","Shāngchéng Lù"]],L:[
- {t:"WeChat",i:[["加|个|微信|吧","jiā|ge|Wēixìn|ba","On s'ajoute sur WeChat ?"],["你|有|微信|吗？","nǐ|yǒu|Wēixìn|ma?","Tu as WeChat ?"],["我|扫|你|还是|你|扫|我？","wǒ|sǎo|nǐ|háishi|nǐ|sǎo|wǒ?","Je te scanne ou tu me scannes ?"],["我|发|给|你","wǒ|fā|gěi|nǐ","Je te l'envoie"],["保持|联系","bǎochí|liánxì","On reste en contact"]],c:[{w:"Un ami",z:"加个微信吧！",p:"Jiā ge Wēixìn ba !",f:"On s'ajoute sur WeChat !",a:2,x:[0]}]},
- {t:"Sortir",i:[["你|今天|有|空|吗？","nǐ|jīntiān|yǒu|kòng|ma?","Tu es libre aujourd'hui ?"],["一起|去|吃饭|吧","yìqǐ|qù|chīfàn|ba","Allons manger ensemble"],["几点|见？","jǐ diǎn|jiàn?","On se voit à quelle heure ?"],["在|哪儿|见？","zài|nǎr|jiàn?","On se retrouve où ?"],["我|到|了","wǒ|dào|le","Je suis arrivé(e)"]],c:[{w:"Une amie",z:"你在哪儿？",p:"Nǐ zài nǎr ?",f:"Tu es où ?",a:4}]},
- {t:"Le campus",i:[["图书馆","túshūguǎn","La bibliothèque"],["食堂","shítáng","La cantine"],["宿舍","sùshè","La résidence étudiante"],["教室|在|哪儿？","jiàoshì|zài|nǎr?","Où est la salle de cours ?"],["我|迟到|了","wǒ|chídào|le","Je suis en retard"]]},
- {t:"En soirée",i:[["你|喝|什么？","nǐ|hē|shénme?","Tu bois quoi ?"],["我|请|你","wǒ|qǐng|nǐ","C'est moi qui t'invite"],["太|好|了！","tài|hǎo|le!","Génial !"],["我|累|了","wǒ|lèi|le","Je suis fatigué(e)"],["明天|见","míngtiān|jiàn","À demain"]]}
+ {t:"WeChat",i:[["有|微信|吗？","yǒu|Wēixìn|ma?","Tu as WeChat ?"],["加|微信|吧","jiā|Wēixìn|ba","On s'ajoute sur WeChat ?"],["我|扫|你","wǒ|sǎo|nǐ","Je te scanne"],["发|我","fā|wǒ","Envoie-le-moi"]],c:[{w:"Un ami",z:"加微信吧！",p:"Jiā Wēixìn ba !",f:"On s'ajoute sur WeChat !",a:2,x:[0,1,3]}]},
+ {t:"Sortir",i:[["有|空|吗？","yǒu|kòng|ma?","Tu es libre ?"],["去|吃饭|吧","qù|chīfàn|ba","On va manger ?"],["几点|见？","jǐ diǎn|jiàn?","On se voit à quelle heure ?"],["哪儿|见？","nǎr|jiàn?","On se retrouve où ?"],["我|到|了","wǒ|dào|le","Je suis arrivé(e)"]],c:[{w:"Une amie",z:"你在哪儿？",p:"Nǐ zài nǎr ?",f:"Tu es où ?",a:4}]},
+ {t:"Le campus",i:[["图书馆","túshūguǎn","La bibliothèque"],["食堂","shítáng","La cantine"],["宿舍","sùshè","La résidence étudiante"],["教室","jiàoshì","La salle de cours"],["我|迟到|了","wǒ|chídào|le","Je suis en retard"]]},
+ {t:"En soirée",i:[["喝|什么？","hē|shénme?","Tu bois quoi ?"],["我|请|你","wǒ|qǐng|nǐ","C'est moi qui t'invite"],["太|好|了！","tài|hǎo|le!","Génial !"],["我|累|了","wǒ|lèi|le","Je suis fatigué(e)"],["明天|见","míngtiān|jiàn","À demain"]]}
 ]},
 {name:"Urgences et santé",st:[["新天地","Xīntiāndì"],["豫园","Yùyuán"],["同济大学","Tóngjì Dàxué"],["五角场","Wǔjiǎochǎng"],["新江湾城","Xīnjiāngwānchéng"]],L:[
- {t:"Demander de l'aide",i:[["救命！","jiùmìng!","Au secours !"],["我|需要|帮助","wǒ|xūyào|bāngzhù","J'ai besoin d'aide"],["我|不|舒服","wǒ|bù|shūfu","Je ne me sens pas bien"],["医院|在|哪儿？","yīyuàn|zài|nǎr?","Où est l'hôpital ?"],["请|叫|救护车","qǐng|jiào|jiùhùchē","Appelez une ambulance","Numéros en Chine : 120 pour l'ambulance, 110 pour la police."]]},
- {t:"Les symptômes",i:[["我|头疼","wǒ|tóuténg","J'ai mal à la tête"],["我|肚子|疼","wǒ|dùzi|téng","J'ai mal au ventre"],["我|发烧|了","wǒ|fāshāo|le","J'ai de la fièvre"],["我|感冒|了","wǒ|gǎnmào|le","J'ai attrapé un rhume"],["药店","yàodiàn","La pharmacie"]]},
- {t:"Perdu ou volé",i:[["我|的|手机|丢|了","wǒ|de|shǒujī|diū|le","J'ai perdu mon téléphone"],["我|的|钱包|被|偷|了","wǒ|de|qiánbāo|bèi|tōu|le","On m'a volé mon portefeuille"],["警察","jǐngchá","La police"],["我|找不到|我|的|酒店","wǒ|zhǎo bu dào|wǒ|de|jiǔdiàn","Je ne trouve pas mon hôtel"],["请|帮|我|打|电话","qǐng|bāng|wǒ|dǎ|diànhuà","Vous pouvez téléphoner pour moi ?"]]},
- {t:"Se débrouiller",i:[["我|的|手机|没|电|了","wǒ|de|shǒujī|méi|diàn|le","Mon téléphone n'a plus de batterie"],["可以|借|一下|充电宝|吗？","kěyǐ|jiè|yíxià|chōngdiànbǎo|ma?","Je peux emprunter une batterie externe ?"],["这里|有|WiFi|吗？","zhèlǐ|yǒu|WiFi|ma?","Il y a du wifi ici ?"],["我|是|外国人","wǒ|shì|wàiguó rén","Je suis étranger, étrangère"],["请|写|下来","qǐng|xiě|xiàlái","Vous pouvez l'écrire ?"]]}
+ {t:"Demander de l'aide",i:[["救命！","jiùmìng!","Au secours !"],["帮帮|我","bāngbang|wǒ","Aidez-moi"],["不|舒服","bù|shūfu","Je ne me sens pas bien"],["医院","yīyuàn","L'hôpital"],["救护车","jiùhùchē","Une ambulance","Numéros en Chine : 120 pour l'ambulance, 110 pour la police."]]},
+ {t:"Les symptômes",i:[["头疼","tóuténg","J'ai mal à la tête"],["肚子|疼","dùzi|téng","J'ai mal au ventre"],["发烧|了","fāshāo|le","J'ai de la fièvre"],["感冒|了","gǎnmào|le","J'ai un rhume"],["药店","yàodiàn","La pharmacie"]]},
+ {t:"Perdu ou volé",i:[["手机|丢|了","shǒujī|diū|le","J'ai perdu mon téléphone"],["钱包|丢|了","qiánbāo|diū|le","J'ai perdu mon portefeuille"],["警察","jǐngchá","La police"],["打|电话","dǎ|diànhuà","Téléphoner"],["酒店|在|哪儿？","jiǔdiàn|zài|nǎr?","Où est l'hôtel ?"]]},
+ {t:"Se débrouiller",i:[["没|电|了","méi|diàn|le","Je n'ai plus de batterie"],["充电宝","chōngdiànbǎo","Une batterie externe"],["有|WiFi|吗？","yǒu|WiFi|ma?","Il y a du wifi ?"],["写|一下","xiě|yíxià","Vous pouvez l'écrire ?"]]}
 ]},
 {name:"Discuter",st:[["交通大学","Jiāotōng Dàxué"],["江苏路","Jiāngsū Lù"],["曹杨路","Cáoyáng Lù"],["嘉定北","Jiādìng Běi"],["迪士尼","Díshìní"]],L:[
- {t:"La météo",i:[["天气|怎么样？","tiānqì|zěnmeyàng?","Quel temps fait-il ?"],["今天|很|热","jīntiān|hěn|rè","Il fait chaud aujourd'hui"],["今天|很|冷","jīntiān|hěn|lěng","Il fait froid aujourd'hui"],["下雨|了","xià yǔ|le","Il pleut"],["带|伞|了|吗？","dài|sǎn|le|ma?","Tu as pris un parapluie ?"]]},
- {t:"Les loisirs",i:[["你|喜欢|什么？","nǐ|xǐhuan|shénme?","Qu'est-ce que tu aimes ?"],["我|喜欢|看|电影","wǒ|xǐhuan|kàn|diànyǐng","J'aime regarder des films"],["我|喜欢|运动","wǒ|xǐhuan|yùndòng","J'aime le sport"],["我|不|太|喜欢","wǒ|bú|tài|xǐhuan","Je n'aime pas trop"],["真的|吗？","zhēn de|ma?","C'est vrai ?"]]},
- {t:"Réagir",i:[["没|事","méi|shì","Ce n'est rien, t'inquiète"],["等|一下","děng|yíxià","Attends une seconde"],["我|不|知道","wǒ|bù|zhīdào","Je ne sais pas"],["当然","dāngrán","Bien sûr"],["我|觉得|很|好","wǒ|juéde|hěn|hǎo","Je trouve ça bien"]],c:[{w:"Un ami",z:"对不起，我迟到了。",p:"Duìbuqǐ, wǒ chídào le.",f:"Désolé, je suis en retard.",a:0}]},
- {t:"Parler de la France",i:[["你|去|过|法国|吗？","nǐ|qù|guo|Fǎguó|ma?","Tu es déjà allé(e) en France ?"],["我|是|巴黎|人","wǒ|shì|Bālí|rén","Je suis de Paris","Remplace 巴黎 par ta ville : 里昂 Lǐ'áng (Lyon), 马赛 Mǎsài (Marseille), 图卢兹 Túlúzī (Toulouse)."],["法国|菜|很|好吃","Fǎguó|cài|hěn|hǎochī","La cuisine française est très bonne"],["上海|很|漂亮","Shànghǎi|hěn|piàoliang","Shanghai est très belle"],["我|很|喜欢|中国","wǒ|hěn|xǐhuan|Zhōngguó","J'aime beaucoup la Chine"]]}
+ {t:"La météo",i:[["很|热","hěn|rè","Il fait chaud"],["很|冷","hěn|lěng","Il fait froid"],["下雨|了","xià yǔ|le","Il pleut"],["伞","sǎn","Un parapluie"]]},
+ {t:"Les loisirs",i:[["喜欢|吗？","xǐhuan|ma?","Tu aimes ?"],["我|喜欢","wǒ|xǐhuan","J'aime bien"],["不|喜欢","bù|xǐhuan","Je n'aime pas"],["看|电影","kàn|diànyǐng","Regarder un film"],["真的|吗？","zhēn de|ma?","C'est vrai ?"]]},
+ {t:"Réagir",i:[["没|事","méi|shì","T'inquiète"],["等|一下","děng|yíxià","Attends une seconde"],["不|知道","bù|zhīdào","Je ne sais pas"],["当然","dāngrán","Bien sûr"],["很|好","hěn|hǎo","Très bien"]],c:[{w:"Un ami",z:"我迟到了。",p:"Wǒ chídào le.",f:"Je suis en retard.",a:0,x:[4]}]},
+ {t:"Parler de la France",i:[["我|是|巴黎|人","wǒ|shì|Bālí|rén","Je suis de Paris","Ta ville à la place de 巴黎 : 里昂 Lǐ'áng (Lyon), 马赛 Mǎsài (Marseille), 图卢兹 Túlúzī (Toulouse)."],["法国菜|很|好吃","Fǎguó cài|hěn|hǎochī","La cuisine française est très bonne"],["上海|很|漂亮","Shànghǎi|hěn|piàoliang","Shanghai est très belle"],["我|喜欢|中国","wǒ|xǐhuan|Zhōngguó","J'aime la Chine"]]}
 ]},
 {name:"L'heure et les rendez-vous",st:[["七莘路","Qīxīn Lù"],["汉中路","Hànzhōng Lù"],["南京西路","Nánjīng Xīlù"],["国际客运中心","Guójì Kèyùn Zhōngxīn"],["金海路","Jīnhǎi Lù"]],L:[
  {t:"Les jours",i:[["今天","jīntiān","Aujourd'hui"],["明天","míngtiān","Demain"],["昨天","zuótiān","Hier"],["周末","zhōumò","Le week-end"],["星期一","xīngqī yī","Lundi","星期 + chiffre : 星期二 mardi, 星期三 mercredi… et 星期天 pour dimanche."]]},
- {t:"L'heure",i:[["现在|几点？","xiànzài|jǐ diǎn?","Quelle heure est-il ?"],["三|点","sān|diǎn","Trois heures"],["八|点|半","bā|diǎn|bàn","Huit heures et demie"],["早上","zǎoshang","Le matin"],["晚上","wǎnshang","Le soir"]]},
- {t:"Se retrouver",i:[["明天|晚上|七|点|见","míngtiān|wǎnshang|qī|diǎn|jiàn","On se voit demain à 19 h"],["你|在|哪儿？","nǐ|zài|nǎr?","Tu es où ?"],["马上|到","mǎshàng|dào","J'arrive tout de suite"],["我|晚|一点|到","wǒ|wǎn|yìdiǎn|dào","J'arrive un peu en retard"],["改天|吧","gǎitiān|ba","Une autre fois"]],c:[{w:"Une amie",z:"你在哪儿？",p:"Nǐ zài nǎr ?",f:"Tu es où ?",a:2,x:[1,3]}]},
- {t:"Réserver",i:[["我|想|订|一张|桌子","wǒ|xiǎng|dìng|yì zhāng|zhuōzi","Je voudrais réserver une table"],["今天|晚上|四个|人","jīntiān|wǎnshang|sì ge|rén","Ce soir, quatre personnes"],["几点|开门？","jǐ diǎn|kāimén?","Ça ouvre à quelle heure ?"],["营业|到|几点？","yíngyè|dào|jǐ diǎn?","Vous êtes ouverts jusqu'à quelle heure ?"],["我|想|取消|预订","wǒ|xiǎng|qǔxiāo|yùdìng","Je voudrais annuler ma réservation"]],c:[{w:"Le restaurant",z:"几位？",p:"Jǐ wèi ?",f:"Pour combien de personnes ?",a:1}]}
+ {t:"L'heure",i:[["几点？","jǐ diǎn?","Quelle heure ?"],["三|点","sān|diǎn","Trois heures"],["八|点|半","bā|diǎn|bàn","Huit heures et demie"],["早上","zǎoshang","Le matin"],["晚上","wǎnshang","Le soir"]]},
+ {t:"Se retrouver",i:[["明天|七|点","míngtiān|qī|diǎn","Demain à 7 h"],["你|在|哪儿？","nǐ|zài|nǎr?","Tu es où ?"],["马上|到","mǎshàng|dào","J'arrive tout de suite"],["晚|一点","wǎn|yìdiǎn","Un peu plus tard"],["改天|吧","gǎitiān|ba","Une autre fois"]],c:[{w:"Une amie",z:"你在哪儿？",p:"Nǐ zài nǎr ?",f:"Tu es où ?",a:2,x:[1,3]}]},
+ {t:"Réserver",i:[["订|位子","dìng|wèizi","Réserver une table"],["四|位","sì|wèi","Quatre personnes"],["几点|开门？","jǐ diǎn|kāimén?","Ça ouvre à quelle heure ?"],["几点|关门？","jǐ diǎn|guānmén?","Ça ferme à quelle heure ?"],["取消","qǔxiāo","Annuler"]],c:[{w:"Le restaurant",z:"几位？",p:"Jǐ wèi ?",f:"Pour combien de personnes ?",a:1}]}
 ]}
 ];
 // Sens de chaque mot (mot à mot)
@@ -557,87 +557,70 @@ const GLOSS={"你好":"bonjour (litt. « toi bien »)","您好":"bonjour, poli (
 "怎么样":"comment (ça va, c'est)","热":"chaud","冷":"froid","下雨":"pleuvoir","伞":"parapluie","看":"regarder","电影":"film","运动":"sport","真的":"vraiment","事":"chose, souci",
 "知道":"savoir","当然":"bien sûr","觉得":"trouver, penser","过":"avoir déjà fait","巴黎":"Paris","人":"personne","菜":"plat, cuisine","漂亮":"beau, joli","昨天":"hier","周末":"week-end",
 "星期一":"lundi","现在":"maintenant","半":"demi","早上":"matin","晚上":"soir","马上":"tout de suite","改天":"un autre jour","想":"aimerait, vouloir (doux)","桌子":"table",
-"四个":"quatre (personnes, objets)","开门":"ouvrir","营业":"être ouvert (commerce)","取消":"annuler"};
+"四个":"quatre (personnes, objets)","开门":"ouvrir","营业":"être ouvert (commerce)","取消":"annuler",
+"Léo":"ton prénom","留学生":"étudiant(e) étranger(e)","一点点":"un tout petit peu","放":"poser, laisser","冰的":"glacé, frais","地铁":"métro","最低":"le plus bas","不用":"pas besoin","袋子":"sac","帮帮":"aider","法国菜":"cuisine française","关门":"fermer"};
 // Leçons de grammaire. at = station où elles apparaissent ; f = structure [rôle, mot, étiquette] ; e = exemples (mêmes règles que les phrases)
 const GRAMMAR=[
  {id:"mots",at:"0-0",t:"Un caractère, une syllabe",f:[["s","你","toi"],["v","好","bien"]],
-  x:["Chaque caractère se prononce en une seule syllabe et a son propre sens. Les mots se forment en collant des caractères : 你 (toi) + 好 (bien) donne 你好, bonjour.","Il n'y a ni espace entre les mots, ni conjugaison, ni masculin ou féminin. Le pinyin, écrit en lettres, sert seulement à lire la prononciation."],
-  e:[["你好","nǐ hǎo","Bonjour"],["再见","zàijiàn","Au revoir"],["谢谢","xièxie","Merci"]]},
- {id:"bu",at:"0-2",t:"不 : la négation",f:[["s","我","Sujet"],["n","不","pas"],["v","吃","Verbe"],["o","肉","Objet"]],
-  x:["不 bù se place juste devant le verbe ou l'adjectif qu'il nie, jamais à la fin : 是 (être) devient 不是 (ne pas être).","Il se prononce bú devant un 4e ton : 不是 bú shì, 不要 bú yào. Une exception : pour 有 (avoir), on dit 没有."],
-  e:[["不是","bú shì","Non, ce n'est pas ça"],["我|不|吃|肉","wǒ|bù|chī|ròu","Je ne mange pas de viande"],["不要|辣","bú yào|là","Pas épicé"]]},
- {id:"ma",at:"0-3",t:"吗 : poser une question",f:[["s","你","Sujet"],["v","会说","Verbe"],["o","英文","Objet"],["q","吗","?"]],
-  x:["Pour une question à laquelle on répond par oui ou non, on garde la phrase normale et on ajoute 吗 à la fin. L'ordre des mots ne change pas.","Pour répondre oui, on répète le verbe : 会 (je sais). Pour non : 不会."],
-  e:[["你|会|说|英文|吗？","nǐ|huì|shuō|Yīngwén|ma?","Vous parlez anglais ?"],["有|空|房间|吗？","yǒu|kòng|fángjiān|ma?","Vous avez une chambre libre ?"],["远|吗？","yuǎn|ma?","C'est loin ?"]]},
- {id:"zai",at:"0-3",t:"在哪儿 : où est… ?",f:[["s","厕所","Chose"],["v","在","se trouve"],["q","哪儿","où"]],
-  x:["在 veut dire « se trouver à ». Pour demander où est quelque chose : la chose, puis 在哪儿 ?","Le mot question reste à la place de la réponse : 厕所在哪儿？ (les toilettes sont où ?) → 厕所在这儿 (les toilettes sont ici)."],
-  e:[["厕所|在|哪儿？","cèsuǒ|zài|nǎr?","Où sont les toilettes ?"],["电梯|在|哪儿？","diàntī|zài|nǎr?","Où est l'ascenseur ?"],["地铁站|在|哪儿？","dìtiě zhàn|zài|nǎr?","Où est la station de métro ?"]]},
- {id:"shi",at:"1-0",t:"是 : être + nom",f:[["s","我","Sujet"],["v","是","être"],["o","学生","Nom"]],
-  x:["是 relie deux choses : « A est B ». Il ne change jamais : 我是, 你是, 我们是.","On ne l'utilise pas devant un adjectif : pour « je suis content », on dit 我很高兴 (voir 很)."],
-  e:[["我|是|学生","wǒ|shì|xuésheng","Je suis étudiant(e)"],["我|是|法国人","wǒ|shì|Fǎguó rén","Je suis français(e)"],["我|是|交换生","wǒ|shì|jiāohuànshēng","Je suis étudiant(e) en échange"]]},
- {id:"hen",at:"1-0",t:"很 + adjectif",f:[["s","我","Sujet"],["n","很","très"],["v","高兴","Adjectif"]],
-  x:["En chinois, un adjectif fonctionne comme un verbe : pas besoin de 是. On dit 我很高兴 (je suis content), jamais 我是高兴.","很 veut dire « très », mais il sert souvent juste à relier : 今天很热 = il fait chaud aujourd'hui."],
-  e:[["很|高兴|认识|你","hěn|gāoxìng|rènshi|nǐ","Ravi(e) de te rencontrer"],["今天|很|热","jīntiān|hěn|rè","Il fait chaud aujourd'hui"],["上海|很|漂亮","Shànghǎi|hěn|piàoliang","Shanghai est très belle"]]},
- {id:"svo",at:"1-1",t:"Sujet + verbe + objet",f:[["s","我","Qui"],["v","学","Action"],["o","商科","Quoi"]],
-  x:["Comme en français : qui fait l'action, l'action, puis sur quoi elle porte.","Les verbes ne se conjuguent jamais : 我学, 你学, 我们学. Le passé ou le futur se comprennent grâce au contexte ou à des mots comme 今天, 明天."],
-  e:[["我|学|商科","wǒ|xué|shāngkē","J'étudie le commerce"],["我|来自|法国","wǒ|láizì|Fǎguó","Je viens de France"],["我|喜欢|中国菜","wǒ|xǐhuan|Zhōngguó cài","J'aime la cuisine chinoise"]]},
- {id:"lieu",at:"1-1",t:"Le lieu se place avant le verbe",f:[["s","我","Qui"],["t","在上海","Où"],["v","留学","Action"]],
-  x:["Contrairement au français, l'endroit où l'on fait quelque chose se met avant le verbe, avec 在 : 我在上海留学 = « moi à Shanghai étudier ».","Au restaurant, 在这儿吃 (ici manger) veut dire « sur place »."],
-  e:[["我|在|上海|留学","wǒ|zài|Shànghǎi|liúxué","Je fais mes études à Shanghai"],["在|这儿|吃","zài|zhèr|chī","Sur place"],["在|这儿|停","zài|zhèr|tíng","Arrêtez-vous ici"]]},
- {id:"wh",at:"1-2",t:"Le mot question reste à sa place",f:[["s","你","Sujet"],["v","住在","Verbe"],["q","哪儿","où ?"]],
-  x:["On ne déplace pas le mot interrogatif au début comme en français : il prend la place exacte de la réponse. 你住在哪儿？ (tu habites où ?) → 我住在上海.","Avec ces mots, pas besoin de 吗 : 什么 (quoi), 哪儿 (où), 几 et 多少 (combien), 怎么 (comment)."],
-  e:[["你|住|在|哪儿？","nǐ|zhù|zài|nǎr?","Tu habites où ?"],["你|叫|什么|名字？","nǐ|jiào|shénme|míngzi?","Comment tu t'appelles ?"],["你|学|什么？","nǐ|xué|shénme?","Tu étudies quoi ?"]]},
+  x:["你 (toi) + 好 (bien) = 你好, bonjour. Pas de conjugaison, pas de masculin ni de féminin."],
+  e:[["你好","nǐ hǎo","Bonjour"],["谢谢","xièxie","Merci"]]},
+ {id:"bu",at:"0-2",t:"不 : dire non",f:[["n","不","pas"],["v","吃","Verbe"],["o","肉","Objet"]],
+  x:["不 se met juste devant le verbe : 吃 (manger) → 不吃 (ne pas manger)."],
+  e:[["不是","bú shì","Non, ce n'est pas ça"],["不|吃|肉","bù|chī|ròu","Je ne mange pas de viande"]]},
+ {id:"ma",at:"0-3",t:"吗 : poser une question",f:[["v","会","savoir"],["o","英文","anglais"],["q","吗","?"]],
+  x:["Ajoute 吗 à la fin d'une phrase : elle devient une question."],
+  e:[["会|英文|吗？","huì|Yīngwén|ma?","Vous parlez anglais ?"],["远|吗？","yuǎn|ma?","C'est loin ?"]]},
+ {id:"zai",at:"0-3",t:"在哪儿 : où est… ?",f:[["s","厕所","Chose"],["v","在","est"],["q","哪儿","où"]],
+  x:["Ce que tu cherches + 在哪儿 ? Change juste le premier mot."],
+  e:[["厕所|在|哪儿？","cèsuǒ|zài|nǎr?","Où sont les toilettes ?"],["电梯|在|哪儿？","diàntī|zài|nǎr?","Où est l'ascenseur ?"]]},
+ {id:"shi",at:"1-0",t:"是 : être",f:[["s","我","Je"],["v","是","suis"],["o","学生","étudiant"]],
+  x:["是 relie deux choses et ne change jamais : 我是 (je suis), 你是 (tu es)."],
+  e:[["我|是|学生","wǒ|shì|xuésheng","Je suis étudiant(e)"],["我|是|法国人","wǒ|shì|Fǎguó rén","Je suis français(e)"]]},
+ {id:"hen",at:"1-0",t:"很 + adjectif",f:[["n","很","très"],["v","近","proche"]],
+  x:["Devant un adjectif, on met 很 et pas 是 : 很近, c'est tout près."],
+  e:[["很|近","hěn|jìn","C'est tout près"],["上海|很|漂亮","Shànghǎi|hěn|piàoliang","Shanghai est très belle"]]},
+ {id:"svo",at:"1-1",t:"Qui + action + quoi",f:[["s","我","Qui"],["v","学","Action"],["o","中文","Quoi"]],
+  x:["Même ordre qu'en français, et le verbe ne change jamais."],
+  e:[["我|学|中文","wǒ|xué|Zhōngwén","J'apprends le chinois"],["我|要|这个","wǒ|yào|zhège","Je prends ça"]]},
+ {id:"lieu",at:"1-1",t:"Le lieu avant l'action",f:[["t","在这儿","Où"],["v","吃","Action"]],
+  x:["On dit « ici manger » : le lieu d'abord, l'action après."],
+  e:[["在|这儿|吃","zài|zhèr|chī","Sur place"],["在|这儿|停","zài|zhèr|tíng","Arrêtez-vous ici"]]},
+ {id:"wh",at:"1-2",t:"什么, 哪儿, 几 : les questions",f:[["s","你","tu"],["v","学","étudies"],["q","什么","quoi ?"]],
+  x:["Le mot question reste à la place de la réponse, comme « tu étudies quoi ? ». Pas besoin de 吗."],
+  e:[["你|学|什么？","nǐ|xué|shénme?","Tu étudies quoi ?"],["你|住|哪儿？","nǐ|zhù|nǎr?","Tu habites où ?"]]},
  {id:"ne",at:"1-2",t:"呢 et 也",f:[["s","你","toi"],["q","呢","et… ?"]],
-  x:["呢 renvoie la question : après avoir répondu, 你呢？ veut dire « et toi ? ».","也 (aussi) se place toujours avant le verbe : 我也是 (moi aussi), 我也喜欢 (j'aime aussi)."],
+  x:["你呢 = et toi ? 也 = aussi, juste avant le verbe."],
   e:[["你|呢？","nǐ|ne?","Et toi ?"],["我|也|是","wǒ|yě|shì","Moi aussi"]]},
- {id:"de",at:"1-3",t:"的 : mon, ton, de",f:[["s","我","À qui"],["n","的","de"],["o","中文","Quoi"]],
-  x:["的 relie le possesseur à ce qu'il possède, dans l'ordre inverse du français : 我的护照 = « moi de passeport », mon passeport.","我的 = mon, 你的 = ton, 我们的 = notre."],
-  e:[["我|的|中文|不|好","wǒ|de|Zhōngwén|bù|hǎo","Mon chinois n'est pas bon"],["这|是|我|的|护照","zhè|shì|wǒ|de|hùzhào","Voici mon passeport"],["我|的|手机|丢|了","wǒ|de|shǒujī|diū|le","J'ai perdu mon téléphone"]]},
- {id:"cl",at:"2-2",t:"Nombre + classificateur + nom",f:[["n","一","Nombre"],["v","杯","Mesure"],["o","水","Nom"]],
-  x:["On ne peut pas dire « un eau » : entre le nombre et le nom, on met un mot de mesure. 个 ge marche presque partout.","Les autres dépendent de la forme : 杯 (verre), 瓶 (bouteille), 碗 (bol), 张 (objet plat : billet, table), 位 (personne, poli). Pour « deux », on dit 两 et pas 二 : 两个, 两位."],
-  e:[["一|杯|水","yì|bēi|shuǐ","Un verre d'eau"],["一|碗|面","yì|wǎn|miàn","Un bol de nouilles"],["两|位","liǎng|wèi","Deux personnes"]]},
- {id:"le",at:"2-3",t:"了 : c'est fait, ça a changé",f:[["n","太","trop"],["v","贵","Adjectif"],["q","了","了"]],
-  x:["了 le en fin de phrase signale un changement ou une action terminée : 我到了 (je suis arrivé), 空调坏了 (la clim est tombée en panne).","Avec 太, on obtient 太…了 = « trop… » : 太贵了, c'est trop cher ; 太好了, génial !"],
-  e:[["太|贵|了","tài|guì|le","C'est trop cher"],["我|到|了","wǒ|dào|le","Je suis arrivé(e)"],["空调|坏|了","kōngtiáo|huài|le","La clim est en panne"]]},
- {id:"ba",at:"2-3",t:"吧 et 一点 : demander gentiment",f:[["v","便宜","Adjectif"],["n","一点","un peu plus"],["q","吧","allez"]],
-  x:["吧 ba en fin de phrase transforme une phrase en proposition sympathique : 一起去吃饭吧 = allons manger ensemble !","一点 après un adjectif veut dire « un peu plus » : 慢一点 (plus lentement), 便宜一点 (un peu moins cher)."],
-  e:[["便宜|一点|吧","piányi|yìdiǎn|ba","Un peu moins cher ?"],["一起|去|吃饭|吧","yìqǐ|qù|chīfàn|ba","Allons manger ensemble"],["慢|一点","màn|yìdiǎn","Plus lentement, s'il vous plaît"]]},
- {id:"yao",at:"3-0",t:"要 et 想 : vouloir",f:[["s","我","Sujet"],["v","要","veux"],["o","这个","Quoi"]],
-  x:["要 yào = je veux, je prends. C'est direct mais normal au restaurant ou au magasin, pas impoli. Pour refuser : 不要.","想 xiǎng est plus doux : « j'aimerais ». Pratique pour réserver ou demander un service."],
-  e:[["我|要|这个","wǒ|yào|zhège","Je prends ça"],["我|要|退房","wǒ|yào|tuìfáng","Je voudrais faire le check-out"],["我|想|订|一张|桌子","wǒ|xiǎng|dìng|yì zhāng|zhuōzi","Je voudrais réserver une table"]]},
- {id:"you",at:"3-0",t:"有 / 没有 : avoir, il y a",f:[["s","我","Sujet"],["v","有","avoir"],["o","预订","Quoi"]],
-  x:["有 veut dire à la fois « avoir » et « il y a ». Sa négation est toujours 没有, jamais 不有 : 没有热水, il n'y a pas d'eau chaude.","Pour demander si quelque chose existe : 有…吗？ = vous avez… ?"],
-  e:[["我|有|预订","wǒ|yǒu|yùdìng","J'ai une réservation"],["有|英文|菜单|吗？","yǒu|Yīngwén|càidān|ma?","Vous avez un menu en anglais ?"],["没有|热水","méiyǒu|rèshuǐ","Il n'y a pas d'eau chaude"]]},
- {id:"keyi",at:"3-2",t:"可以 et 能 : pouvoir",f:[["v","可以","Pouvoir"],["o","换房间","Action"],["q","吗","?"]],
-  x:["可以 kěyǐ demande la permission : 可以换房间吗？ (je peux changer de chambre ?). Réponse : 可以 (oui) ou 不可以 (non).","能 néng parle de ce qui est possible : 房卡不能用, la carte ne marche pas. Verbe + 一下 rend une demande plus polie : 帮我一下."],
-  e:[["可以|换|房间|吗？","kěyǐ|huàn|fángjiān|ma?","Je peux changer de chambre ?"],["房卡|不|能|用","fángkǎ|bù|néng|yòng","La carte de la chambre ne marche pas"],["请|帮|我|一下","qǐng|bāng|wǒ|yíxià","Vous pouvez m'aider ?"]]},
- {id:"redup",at:"7-0",t:"看看, 试一下 : juste un peu",f:[["s","我","Sujet"],["v","看看","regarder un peu"]],
-  x:["Doubler un verbe, ou ajouter 一下 après lui, rend l'action courte et légère : 看 (regarder) → 看看 (jeter un œil), 试 → 试一下 (essayer vite fait).","C'est aussi plus poli quand on demande quelque chose."],
-  e:[["我|看看","wǒ|kànkan","Je regarde juste"],["可以|试|一下|吗？","kěyǐ|shì|yíxià|ma?","Je peux essayer ?"],["等|一下","děng|yíxià","Attends une seconde"]]},
- {id:"haishi",at:"8-0",t:"还是 : ou bien ?",f:[["o","A","choix 1"],["q","还是","ou"],["o","B","choix 2"]],
-  x:["Pour proposer un choix dans une question, on met 还是 entre les deux options. Pas besoin de 吗.","微信还是支付宝？ = WeChat ou Alipay ? On l'entend partout à la caisse."],
-  e:[["我|扫|你|还是|你|扫|我？","wǒ|sǎo|nǐ|háishi|nǐ|sǎo|wǒ?","Je te scanne ou tu me scannes ?"],["在|这儿|吃|还是|带|走？","zài|zhèr|chī|háishi|dài|zǒu?","Sur place ou à emporter ?"]]},
- {id:"temps",at:"8-1",t:"Le moment se place avant le verbe",f:[["s","你","Qui"],["t","今天","Quand"],["v","有空","Action"],["q","吗","?"]],
-  x:["Le moment (aujourd'hui, demain, à 7 h) se met au début, ou juste après le sujet, toujours avant le verbe.","Ordre typique : qui + quand + où + action. 明天晚上七点见 = « demain soir 7 h se voir »."],
-  e:[["你|今天|有|空|吗？","nǐ|jīntiān|yǒu|kòng|ma?","Tu es libre aujourd'hui ?"],["明天|晚上|七|点|见","míngtiān|wǎnshang|qī|diǎn|jiàn","On se voit demain à 19 h"],["明天|见","míngtiān|jiàn","À demain"]]},
- {id:"bei",at:"9-2",t:"被 : se faire…",f:[["s","钱包","Chose"],["n","被","se faire"],["v","偷了","Action"]],
-  x:["被 bèi indique qu'on a subi l'action, souvent quelque chose de désagréable : 我的钱包被偷了, mon portefeuille s'est fait voler.","Tu le croiseras surtout pour parler de vols ou d'accidents."],
-  e:[["我|的|钱包|被|偷|了","wǒ|de|qiánbāo|bèi|tōu|le","On m'a volé mon portefeuille"]]},
- {id:"guo",at:"10-3",t:"过 : avoir déjà fait",f:[["s","你","Qui"],["v","去","Verbe"],["n","过","déjà"],["o","法国","Où"],["q","吗","?"]],
-  x:["过 guo juste après un verbe veut dire « l'avoir déjà fait au moins une fois » : 你去过法国吗？ = tu es déjà allé(e) en France ?","Réponse : 去过 (oui) ou 没去过 (non, jamais)."],
-  e:[["你|去|过|法国|吗？","nǐ|qù|guo|Fǎguó|ma?","Tu es déjà allé(e) en France ?"],["我|没|去|过|北京","wǒ|méi|qù|guo|Běijīng","Je ne suis jamais allé(e) à Pékin"]]},
- {id:"qing",at:"0-1",t:"请 : demander poliment",f:[["n","请","s'il vous plaît"],["v","再说","Action"],["o","一遍","encore une fois"]],
-  x:["请 qǐng en début de phrase rend une demande polie : 请 + l'action demandée. 请再说一遍 = « s'il vous plaît, redites une fois ». À l'hôtel ou au restaurant, c'est la façon la plus simple d'être poli.","请 veut aussi dire « inviter » : 我请你 = je t'invite, c'est moi qui paie."],
-  e:[["请|再|说|一遍","qǐng|zài|shuō|yí biàn","Vous pouvez répéter ?"],["请|给|我|菜单","qǐng|gěi|wǒ|càidān","Le menu, s'il vous plaît"],["请|写|下来","qǐng|xiě|xiàlái","Vous pouvez l'écrire ?"]]},
- {id:"serie",at:"1-3",t:"Plusieurs verbes à la suite",f:[["s","我","Qui"],["v","喜欢","Verbe 1"],["v","看","Verbe 2"],["o","电影","Quoi"]],
-  x:["On enchaîne les verbes directement, sans « de » ni « pour » : 我喜欢看电影 = « moi aimer regarder film ». 一起去吃饭 = « ensemble aller manger ».","Les actions se suivent dans l'ordre logique : 请帮我打电话 = « s'il vous plaît aider moi passer un appel »."],
-  e:[["我|喜欢|看|电影","wǒ|xǐhuan|kàn|diànyǐng","J'aime regarder des films"],["一起|去|吃饭|吧","yìqǐ|qù|chīfàn|ba","Allons manger ensemble"],["请|帮|我|打|电话","qǐng|bāng|wǒ|dǎ|diànhuà","Vous pouvez téléphoner pour moi ?"]]},
- {id:"gei",at:"4-0",t:"给 : à quelqu'un",f:[["s","我","Qui"],["v","发","Action"],["n","给","à"],["o","你","Qui reçoit"]],
-  x:["给 gěi veut dire « donner ». Placé après un verbe, il indique à qui va l'action : 我发给你 = je l'envoie à toi.","En début de demande, 给我… = donnez-moi… Très utile pour commander : 请给我菜单, le menu s'il vous plaît."],
-  e:[["请|给|我|菜单","qǐng|gěi|wǒ|càidān","Le menu, s'il vous plaît"],["我|发|给|你","wǒ|fā|gěi|nǐ","Je te l'envoie"],["请|给|我|一个|勺子","qǐng|gěi|wǒ|yí ge|sháozi","Une cuillère, s'il vous plaît"]]},
- {id:"heure",at:"11-1",t:"L'heure : 点 et 半",f:[["n","八","Nombre"],["v","点","heure"],["o","半","et demie"]],
-  x:["Pour dire l'heure : nombre + 点. 三点 = 3 h, 八点半 = 8 h 30.","Le matin (早上) ou le soir (晚上) se place avant : 晚上七点 = 19 h. Pour demander : 几点？"],
-  e:[["现在|几点？","xiànzài|jǐ diǎn?","Quelle heure est-il ?"],["八|点|半","bā|diǎn|bàn","Huit heures et demie"],["晚上|七|点","wǎnshang|qī|diǎn","19 h"]]}
+ {id:"de",at:"1-3",t:"的 : mon, ton",f:[["s","我","moi"],["n","的","de"],["o","护照","passeport"]],
+  x:["我的 = mon, 你的 = ton."],
+  e:[["我|的|护照","wǒ|de|hùzhào","Mon passeport"]]},
+ {id:"cl",at:"2-2",t:"Compter des choses",f:[["n","一","un"],["v","杯","verre"],["o","水","eau"]],
+  x:["Entre le nombre et la chose, il faut un petit mot. Dans le doute, 个 passe presque partout."],
+  e:[["一|杯|水","yì|bēi|shuǐ","Un verre d'eau"],["我|要|两个","wǒ|yào|liǎng ge","J'en veux deux"]]},
+ {id:"le",at:"2-3",t:"了 : c'est fait",f:[["s","我","je"],["v","到","arriver"],["q","了","c'est fait"]],
+  x:["了 à la fin = c'est arrivé. Avec 太, ça veut dire « trop » : 太贵了."],
+  e:[["我|到|了","wǒ|dào|le","Je suis arrivé(e)"],["太|贵|了","tài|guì|le","C'est trop cher"]]},
+ {id:"ba",at:"2-3",t:"吧 et 一点 : en douceur",f:[["v","慢","lent"],["n","一点","un peu plus"]],
+  x:["一点 = un peu plus. 吧 à la fin = « on fait ça ? »."],
+  e:[["慢|一点","màn|yìdiǎn","Plus lentement"],["去|吃饭|吧","qù|chīfàn|ba","On va manger ?"]]},
+ {id:"yao",at:"3-0",t:"要 : je veux",f:[["s","我","je"],["v","要","veux"],["o","这个","ça"]],
+  x:["要 = je veux. 不要 = je ne veux pas, sans."],
+  e:[["我|要|这个","wǒ|yào|zhège","Je prends ça"],["不要|辣","bú yào|là","Pas épicé"]]},
+ {id:"you",at:"3-0",t:"有 : avoir, il y a",f:[["v","有","avoir"],["o","房间","chambre"],["q","吗","?"]],
+  x:["有…吗 ? = vous avez… ? Le contraire est 没有."],
+  e:[["有|房间|吗？","yǒu|fángjiān|ma?","Vous avez une chambre ?"],["没有|热水","méiyǒu|rèshuǐ","Il n'y a pas d'eau chaude"]]},
+ {id:"keyi",at:"3-2",t:"可以 : je peux ?",f:[["v","可以","pouvoir"],["o","换","changer"],["q","吗","?"]],
+  x:["可以 + action + 吗 ? = je peux… ?"],
+  e:[["可以|换|吗？","kěyǐ|huàn|ma?","Je peux changer ?"],["可以|试|吗？","kěyǐ|shì|ma?","Je peux essayer ?"]]},
+ {id:"temps",at:"8-1",t:"Le moment d'abord",f:[["t","明天","Quand"],["v","见","Action"]],
+  x:["Quand, puis l'action : 明天见 = « demain se voir »."],
+  e:[["明天|见","míngtiān|jiàn","À demain"],["明天|七|点","míngtiān|qī|diǎn","Demain à 7 h"]]},
+ {id:"qing",at:"0-1",t:"请 : s'il vous plaît",f:[["n","请","s'il vous plaît"],["v","再说一遍","répéter"]],
+  x:["请 au début rend une demande polie."],
+  e:[["请|再|说|一遍","qǐng|zài|shuō|yí biàn","Répétez, s'il vous plaît"],["请|帮|我","qǐng|bāng|wǒ","Aidez-moi, s'il vous plaît"]]},
+ {id:"heure",at:"11-1",t:"点 : l'heure",f:[["n","八","8"],["v","点","heures"],["o","半","et demie"]],
+  x:["Nombre + 点. Et 半 pour la demie."],
+  e:[["三|点","sān|diǎn","Trois heures"],["八|点|半","bā|diǎn|bàn","Huit heures et demie"]]}
 ];
 const ZODIAC=[["鼠","Rat"],["牛","Buffle"],["虎","Tigre"],["兔","Lapin"],["龙","Dragon"],["蛇","Serpent"],["马","Cheval"],["羊","Chèvre"],["猴","Singe"],["鸡","Coq"],["狗","Chien"],["猪","Cochon"]];
 
@@ -654,15 +637,17 @@ LINES.forEach((ln,u)=>{
   for(let l=0;l<5;l++) NODES.push({id:u+"-"+l,u,l,term:l===4,st:ln.st[l],title:l<4?ln.L[l].t:"Révision de la ligne"});
 });
 const ITEM_BY_KEY=Object.fromEntries(ITEMS.map(x=>[x.key,x]));
+// Anciennes phrases longues → version courte, pour garder la progression déjà acquise
+const ALIAS={"我听不懂":"听不懂","请再说一遍":"再说一遍","我不会说中文":"不会中文","你会说英文吗":"会英文吗","你叫什么名字":"你叫什么","我是交换生":"我是留学生","我二十二岁":"我二十二","你住在哪儿":"你住哪儿","我在学中文":"我学中文","我第一次来中国":"第一次来","你会说法语吗":"会法语吗","便宜一点吧":"便宜一点","我有预订":"有预订","我要办入住":"入住","这是我的护照":"我的护照","我订了两晚":"两晚","有空房间吗":"有房间吗","房间在几楼":"几楼","WiFi密码是多少":"WiFi密码","可以换房间吗":"可以换吗","请帮我一下":"帮我一下","我要退房":"退房","请帮我叫一辆出租车":"叫出租车","可以开发票吗":"发票","请给我菜单":"菜单","有英文菜单吗":"英文菜单","我要一碗面":"一碗面","来一份饺子":"饺子","一瓶啤酒":"啤酒","我要冰的":"冰的","要等多久":"等多久","我不吃肉":"不吃肉","我对花生过敏":"花生过敏","可以刷卡吗":"刷卡","我用支付宝":"支付宝","我们AA吧":"AA吧","请给我一个勺子":"勺子","师傅我去这儿":"去这儿","多久能到":"多久到","坐几号线":"几号线","在哪儿换乘":"换乘","几点出发":"几点走","我迷路了":"迷路了","可以试一下吗":"可以试吗","一百块行吗":"一百行吗","我不要了":"不要了","好成交":"成交","不用了谢谢":"不用了","加个微信吧":"加微信吧","你有微信吗":"有微信吗","我发给你":"发我","你今天有空吗":"有空吗","一起去吃饭吧":"去吃饭吧","在哪儿见":"哪儿见","你喝什么":"喝什么","我不舒服":"不舒服","我头疼":"头疼","我肚子疼":"肚子疼","我发烧了":"发烧了","我感冒了":"感冒了","我的手机丢了":"手机丢了","请帮我打电话":"打电话","我的手机没电了":"没电了","可以借一下充电宝吗":"充电宝","这里有WiFi吗":"有WiFi吗","请写下来":"写一下","今天很热":"很热","今天很冷":"很冷","我喜欢看电影":"看电影","我不知道":"不知道","我觉得很好":"很好","我很喜欢中国":"我喜欢中国","现在几点":"几点","我想取消预订":"取消"};
+const curKey=k=>ITEM_BY_KEY[k]?k:ALIAS[k];
 function toItem(r){const tok=r[0].split("|"),pyt=r[1].split("|"),zh=tok.join("");return {key:zh.replace(PUNCT,""),tok,pyt,zh,py:cap(pyt.join(" ").replace(/\s+([?!])/g," $1")),fr:r[2]};}
 const words=it=>it.tok.map(t=>t.replace(PUNCT,""));
 const has=(t,...w)=>w.some(x=>t.includes(x));
 const isNum=x=>/^[一二三四五六七八九十两]+$/.test(x||"");
 // Quelles phrases utilisent chaque structure (sert à expliquer au moment où on la rencontre)
-const SERIE_V=new Set(["喜欢","看","去","吃饭","吃","来","帮","打","会","说","想","叫","学","用","借","坐","试","等","写","发","喝","买","找不到","听不懂"]);
 const GMATCH={
   mots:t=>t.join("")==="你好",
-  bu:t=>has(t,"不","不是","不要"),
+  bu:t=>has(t,"不","不是","不要","不用"),
   ma:t=>has(t,"吗"),
   zai:t=>{const i=t.indexOf("在");return i>=0&&t[i+1]==="哪儿"},
   shi:t=>has(t,"是"),
@@ -678,14 +663,8 @@ const GMATCH={
   yao:t=>has(t,"要","想","不要"),
   you:t=>has(t,"有","没有"),
   keyi:t=>has(t,"可以","能"),
-  redup:t=>has(t,"看看","一下"),
-  haishi:t=>has(t,"还是"),
   temps:t=>has(t,"今天","明天","晚上","早上","现在","昨天"),
-  bei:t=>has(t,"被"),
-  guo:t=>has(t,"过"),
   qing:t=>t[0]==="请",
-  gei:t=>has(t,"给"),
-  serie:t=>t.filter(x=>SERIE_V.has(x)).length>=2,
   heure:t=>has(t,"几点","半")||t.some((x,i)=>x==="点"&&isNum(t[i-1]))
 };
 const gramFor=it=>GRAMMAR.filter(g=>GMATCH[g.id]&&GMATCH[g.id](words(it)));
@@ -828,9 +807,9 @@ function clean(d){
   const num=v=>Number.isFinite(+v)?+v:0, str=(v,n)=>typeof v==="string"?v.slice(0,n):"";
   const done={}; if(d.done&&typeof d.done==="object") for(const n of NODES) if(num(d.done[n.id])>0) done[n.id]=num(d.done[n.id]);
   const hist={}; if(d.hist&&typeof d.hist==="object") for(const k in d.hist) if(/^\d{4}-\d\d-\d\d$/.test(k)) hist[k]=num(d.hist[k]);
-  const sr={}; if(d.sr&&typeof d.sr==="object") for(const k in d.sr) if(ITEM_BY_KEY[k]&&Array.isArray(d.sr[k])) sr[k]=[num(d.sr[k][0]),num(d.sr[k][1])];
+  const sr={}; if(d.sr&&typeof d.sr==="object") for(const k in d.sr){ const c=curKey(k); if(c&&Array.isArray(d.sr[k])&&(c===k||!d.sr[c])) sr[c]=[num(d.sr[k][0]),num(d.sr[k][1])]; }
   const gs=Array.isArray(d.gs)?[...new Set(d.gs.filter(k=>typeof k==="string"&&GRAMMAR.some(g=>g.id===k)))]:[];
-  const fc=Array.isArray(d.fc)?[...new Set(d.fc.filter(k=>typeof k==="string"&&ITEM_BY_KEY[k]))].slice(0,300):[];
+  const fc=Array.isArray(d.fc)?[...new Set(d.fc.filter(k=>typeof k==="string").map(curKey).filter(Boolean))].slice(0,300):[];
   return {v:1,nick:str(d.nick,24).trim()||"Voyageur",animal:Math.max(0,Math.min(11,num(d.animal)|0)),dep:/^\d{4}-\d\d-\d\d$/.test(d.dep)?d.dep:"2027-02-15",
     goal:[10,20,30,50].includes(num(d.goal))?num(d.goal):20,start:/^\d{4}-\d\d-\d\d$/.test(d.start)?d.start:dayKey(),xp:num(d.xp),wk:str(d.wk,10),wkXp:num(d.wkXp),
     streak:num(d.streak),best:num(d.best),last:str(d.last,10),hist,done,sr,fc,gs,upd:num(d.upd)};
@@ -1178,7 +1157,7 @@ async function openOnboarding(){
   };
   openModal(h("div",{class:"sheet",role:"dialog","aria-modal":"true","aria-labelledby":"ob-title"},
     h("div",null,h("div",{class:"kicker",style:"color:var(--brand-text)"},"上车 · shàng chē · montez à bord"),h("h2",{id:"ob-title",style:"margin-top:6px"},"Bienvenue dans le métro")),
-    h("p",{class:"muted",style:"margin:-8px 0 0"},"12 lignes, 60 stations : les phrases utiles pour l'hôtel, le restaurant, le taxi et la vie étudiante. Tes amis voient où tu en es."),
+    h("p",{class:"muted",style:"margin:-8px 0 0"},"12 lignes, 60 stations : les mots et phrases courtes pour l'hôtel, le restaurant, le taxi et la vie étudiante. Tes amis voient où tu en es."),
     h("div",{class:"field"},h("label",{for:"ob-nick"},"Ton pseudo"),nick,err),
     h("div",{class:"field"},h("span",{class:"lab"},"Ton animal du zodiaque chinois"),zodiacPicker(animal,a=>animal=a)),
     h("div",{class:"field"},h("label",{for:"ob-dep"},"Date de départ en Chine"),dep),
@@ -1223,12 +1202,12 @@ function buildSteps(node){
   if(!node){ // révision rapide
     const w=weakest(learnedItems(P),10);
     w.forEach(it=>steps.push(makeStep(randType(it),it)));
-    return injectGrammar(withMatch(steps,w.slice(0,5),4),2);
+    return injectGrammar(withMatch(steps,w.slice(0,5),4),1);
   }
   if(node.term){
     const pool=ITEMS.filter(x=>x.u===node.u), w=weakest(pool,12);
     w.forEach(it=>steps.push(makeStep(randType(it),it)));
-    return injectGrammar(withMatch(shuffle(steps),shuffle(pool).slice(0,5),5),2);
+    return injectGrammar(withMatch(shuffle(steps),shuffle(pool).slice(0,5),5),1);
   }
   const its=ITEMS.filter(x=>x.u===node.u&&x.l===node.l), ls=LINES[node.u].L[node.l], first=!P.done[node.id];
   const mixed=[];
@@ -1244,7 +1223,7 @@ function buildSteps(node){
   }
   (ls.c||[]).forEach(c=>mixed.push(makeStep("ctx",its[c.a],{c})));
   const out=steps.concat(shuffle(mixed));
-  return injectGrammar(first?out:withMatch(out,its,4),first?3:2);
+  return injectGrammar(first?out:withMatch(out,its,4),1);
 }
 // Insère, avant la première phrase qui l'utilise, chaque règle jamais expliquée (après la carte « nouvelle phrase »)
 function injectGrammar(steps,max){
@@ -1304,7 +1283,7 @@ function renderStep(){
     return;
   }
   if(s.t==="intro"){
-    body.push(h("div",{class:"q-kicker",style:`color:${lessonColor()}`},"Nouvelle phrase"));
+    body.push(h("div",{class:"q-kicker",style:`color:${lessonColor()}`},it.tok.length>1?"Nouvelle phrase":"Nouveau mot"));
     body.push(h("div",{class:"card-new pop"},zhEl("div",it.zh,"zh"),h("div",{class:"py"},it.py),h("div",{class:"fr"},it.fr),it.note?h("div",{class:"note"},it.note):null,h("div",{class:"audio-row"},audioBtns(it.zh))));
     if(it.tok.length>1) body.push(h("div",{class:"q-kicker",style:"text-align:center;color:var(--muted)"},"Mot à mot"),wordChips(it,knownWords(L.node&&L.node.id)));
     else if(/litt\./.test(gloss(it.zh))) body.push(h("p",{class:"note",style:"text-align:center;margin:0 auto"},"Mot à mot : "+gloss(it.zh)));
@@ -1317,7 +1296,7 @@ function renderStep(){
   L.pick=pick;
   const addOpts=(arr,render,two)=>{ if(two) optsBox.classList.add("two"); arr.forEach((o,i)=>optsBox.append(h("button",{class:"opt","aria-pressed":"false",onclick:()=>{pick(i); if(!L.answered&&(s.t==="fz"||s.t==="ctx")) say(o.zh);}},render(o,i)))); };
   if(s.t==="zf"){
-    body.push(h("div",{class:"q-title"},"Que veut dire cette phrase ?"));
+    body.push(h("div",{class:"q-title"},"Qu'est-ce que ça veut dire ?"));
     const tw=tapWords(it,knownWords(L.node&&L.node.id),"zh");
     body.push(h("div",{class:"prompt"},h("div",{style:"min-width:0"},tw.line,h("div",{class:"py"},it.py)),h("div",{class:"audio-row"},audioBtns(it.zh))),tw.info);
     addOpts(s.opts,(o,i)=>optCard(o,"fr",i)); body.push(optsBox); say(it.zh);
@@ -1599,7 +1578,7 @@ function fbSignOut(){ fb.auth.signOut().then(()=>location.reload()); }
 function openSignIn(){
   openModal(h("div",{class:"sheet",role:"dialog","aria-modal":"true","aria-labelledby":"si-title"},
     h("div",null,h("div",{class:"kicker",style:"color:var(--brand-text)"},"上车 · shàng chē · montez à bord"),h("h2",{id:"si-title",style:"margin-top:6px"},"Bienvenue dans le métro")),
-    h("p",{class:"muted",style:"margin:-8px 0 0"},"12 lignes, 60 stations : les phrases utiles pour l'hôtel, le restaurant, le taxi et la vie étudiante. Connecte-toi pour retrouver ta progression sur tous tes appareils et voir où en sont tes amis."),
+    h("p",{class:"muted",style:"margin:-8px 0 0"},"12 lignes, 60 stations : les mots et phrases courtes pour l'hôtel, le restaurant, le taxi et la vie étudiante. Connecte-toi pour retrouver ta progression sur tous tes appareils et voir où en sont tes amis."),
     h("button",{class:"btn wide",onclick:fbSignIn},"Se connecter avec Google"),
     h("button",{class:"btn ghost wide",onclick:()=>{lsSet("mm-no-account",1);closeModal();mode="local";P=lsGet("mm-player-local");if(P)P=clean(P);renderAll();if(!P)openOnboarding();}},"Jouer sans compte"),
     h("p",{class:"muted",style:"margin:0;font-size:13px"},"Sans compte, ta progression reste dans ce navigateur et tu n'apparais pas dans le classement.")));

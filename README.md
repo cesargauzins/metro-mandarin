@@ -1,6 +1,6 @@
 # Métro Mandarin
 
-Le chinois de survie pour partir en Chine, façon Duolingo. Le parcours est un plan du métro de Shanghai : 12 lignes thématiques (bases, hôtel, restaurant, taxi, marchandage, vie étudiante, urgences…), 60 stations et 240 phrases avec caractères, pinyin, traduction et audio.
+Le chinois de survie pour partir en Chine, façon Duolingo. Le parcours est un plan du métro de Shanghai : 12 lignes thématiques (bases, hôtel, restaurant, taxi, marchandage, vie étudiante, urgences…), 60 stations et 226 mots et phrases courtes avec caractères, pinyin, traduction et audio.
 
 **En ligne :** https://shanghai.sudoo.fr/
 
